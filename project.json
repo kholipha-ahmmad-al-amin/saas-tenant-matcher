@@ -1,0 +1,17 @@
+{
+  "number": 174,
+  "name": "saas-tenant-matcher",
+  "title": "SaaS Tenant Matcher",
+  "niche": "tenant-aware usage reporting",
+  "target_user": "SaaS founders",
+  "primary_skill": "PostgreSQL data modeling",
+  "secondary_skills": "Matcher, validation, documentation, privacy-aware sample data",
+  "stack": "sql",
+  "kind": "sql",
+  "workflow": "rank candidates to needs using transparent feature overlap for tenant-aware usage reporting.",
+  "input_data": "candidate and requirement records",
+  "expected_output": "ranked matches with explanations",
+  "uniqueness": "Domain saas-tenant addresses tenant-aware usage reporting; workflow matcher uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 18,
+  "workflow_index": 4
+}
